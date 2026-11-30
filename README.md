@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/karaoke-dream"><img src="banner.png" width="100%" alt="karaoke-dream — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/karaoke-dream@main/repo-muse.svg" width="100%" alt="Муза karaoke-dream: мастерская СЦЕНА СОФИТОВ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 90 | 18 | 176 | 2026-11-28 | 1 |
+| 95 | 21 | 185 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# karaoke-dream
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/karaoke-dream"><img src="banner.png" width="100%" alt="karaoke-dream — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # karaoke-dream
 
