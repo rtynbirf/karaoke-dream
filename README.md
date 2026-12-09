@@ -164,7 +164,7 @@ src/js/songs/         # демо-композитор — единый исто�
 src/js/audio/         # WebAudio-движок, синтезатор, YIN
 src/js/ui/            # экраны, питч-трейл (DOM/canvas)
 src/js/main.js        # оркестратор
-tests/                # node:test — 21 тест чистой логики
+tests/                # node:test — 27 тест чистой логики
 scripts/              # smoke-импорт всех модулей в Node
 docs/                 # канон: концепция → ТЗ → архитектура → roadmap → реализация
 ```
