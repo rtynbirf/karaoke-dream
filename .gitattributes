@@ -4,3 +4,4 @@
 *.svg text
 *.mp3 binary
 *.wav binary
+/INV_LEDGER.jsonl merge=union
